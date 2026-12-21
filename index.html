@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Movie Catalog UI</title>
+</head>
+<body>
+  <div id="app">
+    <h1>Каталог фильмов</h1>
+    <label>Адрес сервера: <input id="server-url" type="text" placeholder="http://localhost:8000" /></label>
+    <button id="save-url">Сохранить</button>
+    <p id="status"></p>
+
+    <form id="add-movie-form">
+      <input id="title" placeholder="Название" required />
+      <input id="year" type="number" placeholder="Год" required />
+      <input id="genre" placeholder="Жанр" required />
+      <input id="rating" type="number" step="0.1" placeholder="Рейтинг" required />
+      <button type="submit">Добавить</button>
+    </form>
+
+    <div id="filters">
+      <input id="filter-genre" placeholder="Фильтр по жанру" />
+      <input id="filter-rating" type="number" step="0.1" placeholder="Мин. рейтинг" />
+      <button id="apply-filters">Фильтр</button>
+    </div>
+
+    <table>
+      <thead><tr><th>ID</th><th>Название</th><th>Год</th><th>Жанр</th><th>Рейтинг</th><th></th></tr></thead>
+      <tbody id="movies-body"></tbody>
+    </table>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
